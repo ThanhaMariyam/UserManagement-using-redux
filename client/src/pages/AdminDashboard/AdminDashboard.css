@@ -1,0 +1,73 @@
+.admin-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+.admin-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.search-input {
+  width: 98%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.user-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.user-form input,
+.user-form select {
+  width: 95%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex: 1;
+}
+.user-form input[type="file"] {
+  padding: 5px;
+  width: 97%;
+}
+.user-form button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.user-table th,
+.user-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+.user-table .profile-image {
+  border-radius: 50%;
+}
+.user-table button {
+  margin: 0 5px;
+  padding: 5px 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.user-table button:nth-child(2) {
+  background-color: #dc3545;
+}
+.user-form .error,
+.error {
+  color: red;
+  text-align: left;
+  margin: 8px 0;
+  font-size: 14px;
+}
